@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>차량 운행 일지 - 개인정보 처리방침</title>
+    <title>드라이브북 (DriveBook) - 개인정보 처리방침</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -37,6 +37,13 @@
             border-left: 4px solid #e74c3c;
             margin: 20px 0;
         }
+        .identity {
+            background-color: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .identity ul { margin: 0; padding-left: 20px; }
         .contact-info {
             background-color: #f8f9fa;
             padding: 20px;
@@ -49,140 +56,241 @@
             color: #7f8c8d;
             margin-bottom: 20px;
         }
-        .warning {
-            background-color: #fff3cd;
-            border: 1px solid #ffeaa7;
-            padding: 15px;
-            border-radius: 5px;
-            margin: 20px 0;
-        }
+        .lang { text-align: right; margin-bottom: 10px; }
+        hr { margin: 50px 0; border: 0; border-top: 1px solid #ddd; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>개인정보 처리방침</h1>
-        <div class="date">최종 업데이트: 2025년 8월 10일</div>
-        
-        <div class="highlight">
-            <strong>요약:</strong> 본 차량 운행 일지 앱은 사용자의 개인정보를 최소한으로 수집하며, 운행 기록 관리 기능을 위해 필요한 정보만 기기 내부에 저장합니다. Google AdMob을 통해 광고를 제공하며, 광고 ID 및 기기 정보는 광고 서비스 제공 목적으로만 사용됩니다. 모든 데이터는 사용자의 기기에서만 처리되며, 외부 서버로 전송되지 않습니다. 본 앱은 성인 사용자를 대상으로 합니다.
+        <div class="lang"><a href="#en">English</a></div>
+        <h1>드라이브북 개인정보 처리방침</h1>
+        <div class="date">최종 업데이트: 2026년 11월 6일</div>
+
+        <div class="identity">
+            <ul>
+                <li><strong>앱 이름:</strong> 드라이브북 (DriveBook) — Google Play 스토어 등록 앱</li>
+                <li><strong>패키지 이름:</strong> com.vehiclelog.lifelog</li>
+                <li><strong>개발자 이름(Google Play):</strong> 점점감성코더</li>
+                <li><strong>개인정보 처리자:</strong> 김명인 (Myungin Kim), 개인 개발자</li>
+                <li><strong>문의 이메일:</strong> jeomcoder@outlook.com</li>
+            </ul>
         </div>
 
-        <h2>1. 개인정보 수집 및 이용</h2>
-        <p>본 차량 운행 일지 앱("앱")은 다음과 같이 개인정보를 처리합니다:</p>
+        <div class="highlight">
+            <strong>요약:</strong> 드라이브북은 회원가입·로그인이 없고, 개발자가 운영하는 서버도 없습니다. 운행 기록·위치·차량·사업자 정보는 <strong>사용자의 기기 안에만</strong> 저장되며 개발자에게 전송되지 않습니다. 앱 개선을 위한 사용 통계(Google Firebase Analytics)와 광고(Google AdMob)에는 광고 ID 등 기기 정보가 Google로 전송될 수 있습니다.
+        </div>
+
+        <p>이 방침은 Google Play 개발자 "점점감성코더"(운영자 김명인, 이하 "개발자")가 제공하는 Android 앱 "드라이브북"(이하 "앱")에 적용됩니다.</p>
+
+        <h2>1. 처리하는 정보</h2>
+        <p><strong>사용자가 입력하거나 앱이 기록하는 정보 (기기 안에만 저장)</strong></p>
         <ul>
-            <li><strong>수집하는 개인정보:</strong> 사용자가 직접 입력하는 운행 기록 데이터</li>
-            <li>출발지, 목적지, 주행 거리, 연료 소모량, 운행 목적, 날짜 및 시간 등의 운행 관련 정보</li>
-            <li>차량 정보 (차종, 연식, 연비 등 사용자가 입력하는 정보)</li>
-            <li>로그인 기능이 없으며, 사용자 식별 정보를 요구하지 않습니다</li>
-            <li>사용자의 개인정보를 외부 서버로 전송하지 않습니다</li>
+            <li>운행 기록: 날짜·시각, 출발지·도착지, 주행 경로(GPS 좌표), 주행 거리, 계기판 누적거리, 운행 목적(업무/개인 등), 메모, 운전자</li>
+            <li>차량 정보: 차종, 자동차등록번호, 연비 등</li>
+            <li>운행기록부 작성 정보: 상호(법인명), 사업자등록번호, 사용자 부서·성명, 추가 운전자 이름</li>
+            <li>주유·정비·경비 기록과 사용자가 첨부한 사진(영수증 등)</li>
+            <li>자주 가는 장소와 자동 분류 규칙</li>
+            <li>자동 기록용으로 사용자가 선택한 차량 블루투스 기기의 이름과 주소</li>
+        </ul>
+        <p><strong>Google 서비스로 전송될 수 있는 정보</strong></p>
+        <ul>
+            <li>Firebase Analytics: 앱 화면 조회·기능 사용 이벤트(예: 운행 저장, 내보내기), 앱 인스턴스 ID, 광고 ID, 기기 모델·OS 버전·언어, 대략적인 지역(IP 기반). 운행 경로·주소·차량번호·이름·사업자 정보는 보내지 않습니다.</li>
+            <li>Google AdMob: 광고 ID, 기기 정보, IP 주소, 광고 노출·클릭 정보</li>
+            <li>주소 변환: 출발지·도착지 좌표를 주소로 바꿀 때 기기의 Android 위치 서비스(지오코더)가 좌표를 해당 서비스 제공자(예: Google)에 보낼 수 있습니다.</li>
         </ul>
 
-        <h2>2. 데이터 저장 및 보관</h2>
-        <p>앱 내 데이터 처리에 대해:</p>
+        <h2>2. 이용 목적</h2>
         <ul>
-            <li>모든 운행 기록 데이터는 <strong>사용자의 기기 내부에만</strong> 저장됩니다</li>
-            <li>외부 서버나 클라우드에 데이터를 업로드하지 않습니다</li>
-            <li>데이터는 기기의 로컬 데이터베이스에 안전하게 저장됩니다</li>
-            <li>앱 삭제 시 모든 데이터가 함께 삭제됩니다</li>
+            <li>운행 기록 작성·자동 기록, 업무용 승용차 운행기록부(국세청 서식) 및 Excel·PDF 파일 생성</li>
+            <li>정비·신고 마감·미분류 운행 알림</li>
+            <li>앱 오류 파악과 기능 개선(사용 통계)</li>
+            <li>무료 앱 운영을 위한 광고 표시</li>
         </ul>
 
-        <h2>3. 광고 서비스 (AdMob)</h2>
-        <p>본 앱은 Google AdMob을 통해 광고를 제공합니다:</p>
+        <h2>3. 위치 정보</h2>
         <ul>
-            <li><strong>광고 식별자:</strong> AdMob은 광고 효과 측정을 위해 광고 ID(AAID/IDFA)를 수집할 수 있습니다</li>
-            <li><strong>광고 데이터:</strong> 사용자가 본 광고, 광고 클릭 등의 정보가 수집될 수 있습니다</li>
-            <li><strong>기기 정보:</strong> 광고 제공을 위해 기기 유형, 운영체제, 언어 설정 등의 정보가 사용될 수 있습니다</li>
-            <li><strong>위치 정보:</strong> 광고 관련성을 높이기 위해 대략적인 위치 정보(도시 수준)가 사용될 수 있습니다</li>
-            <li>이러한 정보는 개인을 직접적으로 식별하지 않으며, 광고 서비스 제공 목적으로만 사용됩니다</li>
+            <li>운행 중 출발지·도착지·경로와 거리를 기록하기 위해 위치 정보를 사용합니다.</li>
+            <li>자동 운행 기록을 켠 경우, 앱이 닫혀 있거나 사용 중이 아닐 때도 운행을 감지·기록하기 위해 <strong>백그라운드 위치</strong>를 사용합니다. 이때 알림창에 기록 중임이 표시됩니다.</li>
+            <li>수집한 위치는 기기 안에만 저장되며 개발자에게 전송되지 않습니다(위 1항의 주소 변환 제외).</li>
+            <li>자동 기록을 끄거나 위치 권한을 철회하면 위치 수집이 중단됩니다.</li>
         </ul>
 
-        <h2>4. 위치 정보 수집 및 처리</h2>
-        <p>운행 기록을 위한 위치 정보 처리:</p>
+        <h2>4. 앱 권한</h2>
         <ul>
-            <li><strong>GPS 위치 정보:</strong> 출발지와 목적지 기록을 위해 사용자가 허용한 경우에만 수집</li>
-            <li>위치 정보는 운행 기록에 필요한 최소한의 정보만 수집</li>
-            <li>수집된 위치 정보는 기기 내부에서만 처리되며 외부로 전송되지 않습니다</li>
-            <li>사용자는 언제든지 위치 권한을 철회할 수 있습니다</li>
+            <li><strong>위치(정밀·대략·백그라운드):</strong> 운행 경로·거리 기록, 자동 기록</li>
+            <li><strong>신체 활동 인식:</strong> 차량 운행 시작·종료 감지(자동 기록)</li>
+            <li><strong>블루투스 연결:</strong> 지정한 차량 블루투스 연결 시 자동 기록 시작</li>
+            <li><strong>카메라·사진:</strong> 영수증 등 사진 첨부(선택)</li>
+            <li><strong>알림:</strong> 운행 기록 중 표시, 정비·마감 알림</li>
+            <li><strong>포그라운드 서비스·부팅 완료 수신·배터리 최적화 제외:</strong> 자동 기록이 중단되지 않도록 유지</li>
+            <li><strong>광고 ID:</strong> 광고 제공 및 사용 통계</li>
         </ul>
+        <p>모든 권한은 기기 설정에서 언제든지 철회할 수 있으며, 선택 권한을 거부해도 수동 기록 등 기본 기능은 사용할 수 있습니다.</p>
 
-        <h2>5. 제3자 정보 공유</h2>
-        <p>본 앱은 다음과 같이 제3자와 정보를 공유할 수 있습니다:</p>
+        <h2>5. 제3자 제공 및 처리 위탁</h2>
+        <p>개발자는 사용자 정보를 판매하지 않습니다. 앱은 다음 Google 서비스를 사용하며, 해당 정보는 Google의 개인정보처리방침에 따라 처리됩니다.</p>
         <ul>
-            <li><strong>광고 네트워크:</strong> Google AdMob을 통해 광고를 제공하며, 광고 관련 데이터는 AdMob의 개인정보 처리방침에 따라 처리됩니다</li>
-            <li>광고 ID 및 기기 정보는 광고 효과 측정 및 맞춤형 광고 제공을 위해 AdMob과 공유될 수 있습니다</li>
-            <li>분석 도구 사용 안 함</li>
-            <li>소셜미디어 연동 안 함</li>
-            <li>운행 기록 데이터는 어떠한 제3자와도 공유되지 않습니다</li>
+            <li>Google Firebase Analytics — 사용 통계</li>
+            <li>Google AdMob — 광고 (맞춤 광고에 광고 ID가 사용될 수 있음)</li>
         </ul>
+        <p>Google 개인정보처리방침: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a><br>
+        Google 파트너 서비스의 데이터 사용: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+        <p>사용자가 직접 내보내기·공유·백업 파일을 다른 앱(이메일, 메신저, 클라우드 등)으로 보낸 경우, 그 파일은 사용자가 선택한 서비스의 방침에 따릅니다.</p>
 
-        <h2>6. 앱 권한</h2>
-        <p>본 앱이 요청하는 권한:</p>
+        <h2>6. 보관 및 삭제</h2>
         <ul>
-            <li><strong>위치 정보 접근:</strong> 출발지와 목적지 자동 기록을 위함 (선택사항)</li>
-            <li><strong>저장소 접근:</strong> 운행 기록 데이터를 기기에 저장하기 위함</li>
-            <li><strong>카메라 접근:</strong> 차량 사진이나 연료 영수증 사진 첨부를 위함 (선택사항)</li>
-            <li>기타 불필요한 권한은 요청하지 않습니다</li>
+            <li>기기에 저장된 정보는 사용자가 앱에서 삭제하거나 앱을 삭제할 때까지 보관되며, 앱 삭제 시 함께 삭제됩니다.</li>
+            <li>백업 기능은 기기에 백업 파일(zip)을 만들 뿐 개발자 서버로 올리지 않습니다. 백업 파일은 사용자가 직접 보관·삭제합니다.</li>
+            <li>Firebase Analytics 데이터는 Google 설정에 따라 최대 14개월 보관 후 삭제됩니다.</li>
+            <li>광고 ID는 기기 설정(Google &gt; 광고)에서 재설정하거나 삭제할 수 있습니다.</li>
         </ul>
 
         <h2>7. 데이터 보안</h2>
-        <p>사용자 데이터의 보안을 위해:</p>
         <ul>
-            <li>모든 데이터는 기기 내부에서만 처리됩니다</li>
-            <li>데이터는 암호화되어 저장됩니다</li>
-            <li>외부 네트워크를 통한 데이터 전송이 없습니다</li>
-            <li>정기적인 보안 업데이트를 제공합니다</li>
+            <li>앱 데이터는 Android 앱 전용 저장소에 저장되어 다른 앱이 접근할 수 없습니다.</li>
+            <li>Google 서비스와의 통신은 암호화(HTTPS)됩니다.</li>
         </ul>
 
-        <div class="warning">
-            <strong>⚠️ 주의사항:</strong> 본 앱은 개인적인 운행 기록 관리 목적으로만 사용하시기 바랍니다. 법적 또는 세무 목적으로 사용 시 별도의 검증이 필요할 수 있습니다.
-        </div>
-
-        <h2>8. 사용자 연령 제한</h2>
-        <p>본 앱은 성인 사용자를 대상으로 합니다:</p>
+        <h2>8. 사용자 권리</h2>
         <ul>
-            <li>만 18세 이상의 운전면허 소지자가 사용할 수 있습니다</li>
-            <li>미성년자의 개인정보는 수집하지 않습니다</li>
-            <li>실제로 운행 기록 관리를 위한 최소한의 정보만 수집합니다</li>
+            <li>앱 안에서 기록을 열람·수정·삭제할 수 있고, 앱을 삭제하면 기기 안의 모든 데이터가 삭제됩니다.</li>
+            <li>개발자는 기기 안의 데이터를 보유하지 않으므로 대신 열람·삭제해 드릴 수 없습니다. Google 서비스에 전송된 정보에 관한 문의는 아래 이메일로 연락해 주세요.</li>
         </ul>
 
-        <h2>9. 개인정보 처리방침 변경</h2>
-        <p>본 처리방침이 변경될 경우:</p>
-        <ul>
-            <li>변경 사항은 이 페이지에 게시됩니다</li>
-            <li>중요한 변경사항이 있을 경우 앱 업데이트를 통해 알려드립니다</li>
-            <li>변경된 처리방침은 게시일로부터 효력이 발생합니다</li>
-        </ul>
+        <h2>9. 아동</h2>
+        <p>앱은 운전자를 위한 앱으로 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
 
-        <h2>10. 사용자 권리</h2>
-        <p>사용자는 다음 권리를 가집니다:</p>
-        <ul>
-            <li>언제든지 앱을 삭제하여 모든 데이터를 제거할 수 있습니다</li>
-            <li>개인정보 처리에 대한 문의를 할 수 있습니다</li>
-            <li>본 처리방침에 동의하지 않을 경우 앱 사용을 중단할 수 있습니다</li>
-            <li>위치 정보 등 권한을 언제든지 철회할 수 있습니다</li>
-        </ul>
-
-        <h2>11. 데이터 백업 및 복원</h2>
-        <p>데이터 관리에 대해:</p>
-        <ul>
-            <li>사용자는 운행 기록 데이터를 CSV 파일로 내보낼 수 있습니다</li>
-            <li>내보낸 데이터는 사용자가 직접 관리해야 합니다</li>
-            <li>앱 재설치 시 기존 데이터는 복원되지 않습니다</li>
-            <li>정기적인 데이터 백업을 권장합니다</li>
-        </ul>
+        <h2>10. 처리방침 변경</h2>
+        <p>방침이 바뀌면 이 페이지에 게시하며, 게시일부터 효력이 발생합니다. 중요한 변경은 앱 업데이트를 통해 안내합니다.</p>
 
         <div class="contact-info">
-            <h2>12. 연락처</h2>
-            <p>개인정보 처리방침에 대한 문의사항이 있으시면 아래로 연락해 주세요:</p>
+            <h2>11. 개인정보 보호책임자 및 연락처</h2>
             <ul>
-                <li><strong>개발자:</strong> 김명인</li>
+                <li><strong>앱:</strong> 드라이브북 (DriveBook, com.vehiclelog.lifelog)</li>
+                <li><strong>개발자:</strong> 점점감성코더</li>
+                <li><strong>개인정보 보호책임자:</strong> 김명인 (Myungin Kim)</li>
                 <li><strong>이메일:</strong> jeomcoder@outlook.com</li>
-                <li><strong>앱명:</strong> 차량 운행 일지</li>
             </ul>
         </div>
 
         <p style="margin-top: 40px; text-align: center; color: #7f8c8d; font-size: 14px;">
-            본 개인정보 처리방침은 2025년 7월 14일부터 시행됩니다.
+            본 개인정보 처리방침은 2026년 11월 6일부터 시행됩니다.
+        </p>
+
+        <hr id="en">
+
+        <h1>DriveBook Privacy Policy</h1>
+        <div class="date">Last updated: November 6, 2026</div>
+
+        <div class="identity">
+            <ul>
+                <li><strong>App name:</strong> 드라이브북 (DriveBook) — as listed on Google Play</li>
+                <li><strong>Package name:</strong> com.vehiclelog.lifelog</li>
+                <li><strong>Developer name (Google Play):</strong> 점점감성코더</li>
+                <li><strong>Data controller:</strong> Myungin Kim (김명인), individual developer</li>
+                <li><strong>Contact:</strong> jeomcoder@outlook.com</li>
+            </ul>
+        </div>
+
+        <div class="highlight">
+            <strong>Summary:</strong> DriveBook has no sign-up or login, and the developer runs no servers. Your trips, locations, vehicle and business details are stored <strong>only on your device</strong> and are never sent to the developer. Usage statistics (Google Firebase Analytics) and ads (Google AdMob) may send device information such as the advertising ID to Google.
+        </div>
+
+        <p>This policy applies to the Android app "DriveBook" ("the app") provided by the Google Play developer "점점감성코더" (operated by Myungin Kim, "the developer").</p>
+
+        <h2>1. Information we handle</h2>
+        <p><strong>Stored on your device only</strong></p>
+        <ul>
+            <li>Trips: date/time, start and end places, route (GPS coordinates), distance, odometer readings, purpose (business/personal), notes, driver</li>
+            <li>Vehicle: model, license plate number, fuel economy</li>
+            <li>Logbook details: company name, business registration number, department and name of users and additional drivers</li>
+            <li>Fuel, maintenance and expense records and attached photos (e.g. receipts)</li>
+            <li>Saved places and auto-classification rules</li>
+            <li>Name and address of the car Bluetooth device you choose for automatic recording</li>
+        </ul>
+        <p><strong>May be sent to Google services</strong></p>
+        <ul>
+            <li>Firebase Analytics: screen views and feature-use events, app instance ID, advertising ID, device model, OS version, language, approximate region (from IP). Routes, addresses, plate numbers, names and business details are not sent.</li>
+            <li>Google AdMob: advertising ID, device information, IP address, ad impressions and clicks</li>
+            <li>Address lookup: when converting coordinates to addresses, the Android geocoder on your device may send coordinates to its provider (e.g. Google).</li>
+        </ul>
+
+        <h2>2. Purposes</h2>
+        <ul>
+            <li>Recording trips (manually or automatically) and generating the business vehicle logbook (Korean National Tax Service form) and Excel/PDF files</li>
+            <li>Maintenance, filing-deadline and unclassified-trip reminders</li>
+            <li>Finding errors and improving the app (usage statistics)</li>
+            <li>Showing ads to keep the app free</li>
+        </ul>
+
+        <h2>3. Location</h2>
+        <ul>
+            <li>Location is used to record start/end places, routes and distance.</li>
+            <li>If you turn on automatic recording, the app uses <strong>background location</strong> to detect and record drives even when the app is closed or not in use. A notification is shown while recording.</li>
+            <li>Location data stays on your device and is not sent to the developer (except the address lookup above).</li>
+            <li>Turning off automatic recording or revoking location permission stops location collection.</li>
+        </ul>
+
+        <h2>4. Permissions</h2>
+        <ul>
+            <li><strong>Location (precise, approximate, background):</strong> trip routes, distance, automatic recording</li>
+            <li><strong>Physical activity recognition:</strong> detecting the start and end of drives</li>
+            <li><strong>Bluetooth connect:</strong> starting recording when your chosen car Bluetooth connects</li>
+            <li><strong>Camera / photos:</strong> attaching receipts (optional)</li>
+            <li><strong>Notifications:</strong> recording status and reminders</li>
+            <li><strong>Foreground service, boot completed, battery optimization exemption:</strong> keeping automatic recording running</li>
+            <li><strong>Advertising ID:</strong> ads and usage statistics</li>
+        </ul>
+        <p>You can revoke any permission in device settings. Basic features such as manual recording work without optional permissions.</p>
+
+        <h2>5. Sharing</h2>
+        <p>The developer does not sell your information. The app uses the following Google services, which process data under Google's Privacy Policy:</p>
+        <ul>
+            <li>Google Firebase Analytics — usage statistics</li>
+            <li>Google AdMob — ads (the advertising ID may be used for personalized ads)</li>
+        </ul>
+        <p>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a><br>
+        How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+        <p>Files you export, share or back up to another app (email, messenger, cloud storage) are governed by that service's policy.</p>
+
+        <h2>6. Retention and deletion</h2>
+        <ul>
+            <li>On-device data is kept until you delete it in the app or uninstall the app, which deletes it.</li>
+            <li>Backups are zip files created on your device and are never uploaded to the developer. You manage and delete them yourself.</li>
+            <li>Firebase Analytics data is retained for up to 14 months and then deleted.</li>
+            <li>You can reset or delete your advertising ID in device settings (Google &gt; Ads).</li>
+        </ul>
+
+        <h2>7. Security</h2>
+        <ul>
+            <li>App data is stored in Android app-private storage that other apps cannot access.</li>
+            <li>Communication with Google services is encrypted (HTTPS).</li>
+        </ul>
+
+        <h2>8. Your rights</h2>
+        <ul>
+            <li>You can view, edit and delete records in the app; uninstalling the app deletes all on-device data.</li>
+            <li>The developer does not hold your on-device data and cannot access or delete it for you. For questions about data sent to Google services, contact the email below.</li>
+        </ul>
+
+        <h2>9. Children</h2>
+        <p>The app is for drivers, is not directed at children under 14, and does not knowingly collect children's personal information.</p>
+
+        <h2>10. Changes</h2>
+        <p>Changes are posted on this page and take effect on the posting date. Significant changes are announced through app updates.</p>
+
+        <div class="contact-info">
+            <h2>11. Contact</h2>
+            <ul>
+                <li><strong>App:</strong> DriveBook (드라이브북, com.vehiclelog.lifelog)</li>
+                <li><strong>Developer:</strong> 점점감성코더</li>
+                <li><strong>Privacy officer:</strong> Myungin Kim (김명인)</li>
+                <li><strong>Email:</strong> jeomcoder@outlook.com</li>
+            </ul>
+        </div>
+
+        <p style="margin-top: 40px; text-align: center; color: #7f8c8d; font-size: 14px;">
+            This policy is effective as of November 6, 2026.
         </p>
     </div>
 </body>
