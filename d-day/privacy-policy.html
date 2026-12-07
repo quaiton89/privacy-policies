@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>디데이 - 개인정보 처리방침</title>
+    <title>Days - 디데이 위젯 개인정보 처리방침</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -49,100 +49,212 @@
             color: #7f8c8d;
             margin-bottom: 20px;
         }
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        h3 { color: #34495e; margin-top: 20px; }
+        .lang { text-align: right; font-size: 14px; }
+        hr { margin: 50px 0 30px; border: none; border-top: 1px solid #ddd; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>개인정보 처리방침</h1>
-        <div class="date">최종 업데이트: 2025년 7월 27일</div>
-        
+        <div class="lang"><a href="#en">English</a></div>
+        <h1>Days - 디데이 위젯 개인정보 처리방침</h1>
+        <div class="date">최종 업데이트: 2026년 12월 7일</div>
+
         <div class="highlight">
-            <strong>요약:</strong> 디데이 앱은 사용자의 개인정보를 수집하지 않습니다. 디데이 관리, 다이어리 작성, 투두리스트 기능과 안드로이드 위젯 설정을 위해 필요한 데이터만 기기 내부에 저장되며, 외부로 전송되지 않습니다.
+            <strong>요약:</strong> Days(패키지 com.MyDays.lifelog)는 회원가입이 없고 개발자가 운영하는 서버가 없습니다. 디데이·일기·사진은 <strong>기기 안에만</strong> 저장됩니다. 사용자가 직접 Google Drive 백업을 켠 경우에만 백업 파일이 <strong>사용자 본인의 Google Drive 앱 전용 숨김 폴더</strong>에 저장되며, 개발자를 포함한 누구도 이 파일을 볼 수 없습니다. 앱은 Google AdMob 광고와 Firebase 사용 통계·오류 보고를 사용합니다.
         </div>
 
-        <h2>1. 개인정보 수집 및 이용</h2>
-        <p>디데이 앱(이하 "앱")은 사용자의 개인정보를 수집하지 않습니다:</p>
+        <h2>1. 처리하는 정보</h2>
+        <h3>1.1 사용자가 입력하는 정보 (기기에 저장)</h3>
         <ul>
-            <li><strong>수집하는 개인정보: 없음</strong></li>
-            <li>앱은 사용자가 직접 입력하는 디데이 정보, 다이어리 내용, 투두리스트만 저장합니다</li>
-            <li>로그인, 회원가입 등 개인 인증 기능이 없습니다</li>
-            <li>사용자의 개인정보를 외부 서버로 전송하지 않습니다</li>
+            <li>디데이: 제목, 날짜(양력·음력), 계산 방식, 메모, 카테고리, 꾸미기(색·테마·스티커·글꼴), 알림 설정, 배경 사진</li>
+            <li>다이어리 기록과 사진, 할 일, 미래 편지</li>
+            <li>앱 설정(언어, 화면 모드, 알림 시각, 위젯·상단바 설정)</li>
+        </ul>
+        <p>이 정보는 기기의 앱 전용 저장소에만 저장되며 개발자에게 전송되지 않습니다. 사진은 사용자가 고른 사진만 앱 저장소로 복사합니다.</p>
+
+        <h3>1.2 Google 계정 정보 (Drive 백업을 켠 경우에만)</h3>
+        <ul>
+            <li>설정에서 "구글 드라이브 자동 백업"을 켜면 Google 로그인을 통해 <strong>계정 이메일 주소</strong>를 받습니다. 이 주소는 연결된 계정을 화면에 보여 주는 용도로만 기기 안에서 사용합니다.</li>
+            <li>요청하는 Drive 권한은 <code>drive.appdata</code> 하나뿐입니다. 이 권한은 Days가 만든 <strong>앱 전용 숨김 폴더</strong>에만 접근할 수 있으며, 사용자의 다른 Drive 파일은 보거나 읽을 수 없습니다.</li>
+            <li>앱은 이 폴더에 백업 파일(위 1.1의 정보와 사진)을 올리고, 목록을 보고, 내려받고, 오래된 백업(최근 2개 초과분)을 삭제합니다.</li>
         </ul>
 
-        <h2>2. 데이터 저장 및 보관</h2>
-        <p>앱 내 데이터 처리에 대해:</p>
+        <h3>1.3 자동으로 수집되는 정보</h3>
         <ul>
-            <li>모든 디데이 정보, 다이어리 내용, 투두리스트는 <strong>사용자의 기기 내부에만</strong> 저장됩니다</li>
-            <li>외부 서버나 클라우드에 데이터를 업로드하지 않습니다</li>
-            <li>안드로이드 위젯 설정 정보도 기기 내부에만 저장됩니다</li>
-            <li>앱 삭제 시 모든 데이터가 함께 삭제됩니다</li>
+            <li><strong>사용 통계 (Firebase Analytics)</strong>: 화면 이동, 기능 사용 여부(예: 위젯 추가, 디데이 만들기), 앱 버전, 기기 종류, 대략적인 지역(국가·도시 단위), 앱 인스턴스 ID. 앱 개선에만 사용하며, <strong>디데이 제목·일기 내용·사진은 보내지 않습니다.</strong></li>
+            <li><strong>오류 보고 (Firebase Crashlytics)</strong>: 앱이 비정상 종료되었을 때의 오류 기록, 기기 종류, OS 버전.</li>
+            <li><strong>광고 (Google AdMob)</strong>: 광고를 보여 주고 측정하기 위해 광고 ID, 기기 정보, IP 주소 등을 수집할 수 있습니다. 리워드 광고는 사용자가 직접 눌렀을 때만 재생됩니다. 평생 프리미엄을 구매하면 광고가 표시되지 않습니다.</li>
         </ul>
 
-        <h2>3. 인터넷 연결 및 데이터 전송</h2>
-        <p>앱 기능을 위해 필요한 데이터 전송:</p>
+        <h3>1.4 인앱 결제</h3>
+        <p>평생 프리미엄 결제는 Google Play 결제 시스템이 처리합니다. 앱은 구매 여부와 구매 확인 정보만 받으며, 카드 번호 등 결제 정보는 받지 않습니다.</p>
+
+        <h2>2. Google 사용자 데이터의 사용</h2>
+        <p>Days가 Google API로 받은 정보의 사용 및 다른 앱으로의 전송은 제한적 사용 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</p>
         <ul>
-            <li><strong>앱 업데이트:</strong> 새로운 기능이나 보안 패치를 위해 앱스토어 연결이 필요할 수 있습니다</li>
-            <li>디데이 관련 데이터는 외부로 전송되지 않습니다</li>
-            <li>사용자 개인정보는 포함되지 않습니다</li>
+            <li>Google Drive와 Google 계정 정보는 사용자가 요청한 백업·복원 기능을 제공하는 데에만 사용합니다.</li>
+            <li>개발자 서버로 전송하거나 제3자에게 판매·공유하지 않으며, 광고나 분석에 사용하지 않습니다.</li>
+            <li>사람이 이 데이터를 열람하지 않습니다.</li>
         </ul>
 
-        <h2>4. 제3자 정보 공유</h2>
-        <p>본 앱은 어떠한 사용자 정보도 제3자와 공유하지 않습니다:</p>
+        <h2>3. 외부 통신</h2>
         <ul>
-            <li>광고 네트워크 사용 안 함</li>
-            <li>분석 도구 사용 안 함</li>
-            <li>소셜미디어 연동 안 함</li>
-            <li>사용자 개인정보를 외부로 전송하지 않음</li>
+            <li><strong>Google 로그인·Google Drive</strong>: Drive 백업을 켠 경우에만 통신합니다. 자동 백업은 Wi-Fi에 연결됐을 때만 하고, "지금 백업하기"는 사용자가 누를 때 합니다.</li>
+            <li><strong>Google AdMob, Firebase</strong>: 위 1.3의 목적으로 통신합니다.</li>
+            <li><strong>Google Play</strong>: 인앱 결제, 앱 평가, 업데이트 확인.</li>
+            <li>그 밖의 서버로 데이터를 보내지 않습니다.</li>
         </ul>
 
-        <h2>5. 앱 권한</h2>
-        <p>본 앱이 요청하는 권한:</p>
+        <h2>4. 보관 및 삭제</h2>
         <ul>
-            <li><strong>위젯 권한:</strong> 안드로이드 홈 화면에 디데이 위젯을 표시하기 위함</li>
-            <li><strong>저장소 접근:</strong> 디데이 정보, 다이어리, 투두리스트 저장 위함</li>
-            <li>기타 불필요한 권한은 요청하지 않습니다</li>
+            <li>기기의 데이터는 사용자가 지우거나 앱을 삭제할 때까지 보관되며, 앱을 삭제하면 함께 삭제됩니다.</li>
+            <li>Drive 백업은 최근 2개까지만 보관하고 그보다 오래된 것은 자동으로 지웁니다.</li>
+            <li>설정에서 자동 백업을 끄면 앱의 Drive 접근 권한이 취소되며, 이때 "백업 지우고 끄기"를 고르면 Drive의 백업도 함께 지웁니다. 남겨 둔 백업은 Google Drive 웹 → 설정 → 앱 관리 → Days → "숨겨진 앱 데이터 삭제"로 지울 수 있습니다.</li>
+            <li>Google 계정 설정(<a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>)에서도 언제든지 Days의 접근 권한을 취소할 수 있습니다.</li>
+            <li>사용 통계·오류 보고는 Google의 보관 정책에 따라 보관됩니다. 광고 ID는 기기 설정에서 재설정하거나 삭제할 수 있습니다.</li>
+            <li>개발자는 사용자의 디데이·일기·사진을 받지 않으므로 대신 지워 드릴 데이터가 없습니다.</li>
         </ul>
 
-        <h2>6. 데이터 보안</h2>
-        <p>사용자 데이터의 보안을 위해:</p>
+        <h2>5. 제3자 제공</h2>
+        <p>개인정보를 판매하지 않습니다. 위 1.3의 Google 서비스(AdMob, Firebase) 외에는 제공하지 않으며, 사용자가 직접 "공유"를 누른 경우에만 사용자가 고른 앱으로 이미지나 텍스트가 전달됩니다.</p>
+
+        <h2>6. 앱 권한</h2>
         <ul>
-            <li>모든 데이터는 기기 내부에서만 처리됩니다</li>
-            <li>외부 네트워크를 통한 데이터 전송이 없습니다</li>
-            <li>사용자가 직접 데이터를 관리할 수 있습니다</li>
+            <li><strong>인터넷</strong>: Google Drive 백업, 광고, 사용 통계·오류 보고, 인앱 결제</li>
+            <li><strong>알림 · 정확한 알람 · 부팅 후 실행</strong>: 디데이 미리 알림, 미래 편지 알림, 상단바 고정, 자정 위젯 갱신</li>
+            <li><strong>사진 선택</strong>: 배경·일기에 넣을 때 사용자가 고른 사진만 읽습니다 (Android 사진 선택기 사용, 전체 사진 접근 권한 없음)</li>
+            <li><strong>파일 선택</strong>: 백업 파일을 가져올 때 사용자가 고른 파일만 읽습니다</li>
         </ul>
 
-        <h2>7. 사용자 연령 제한</h2>
-        <p>본 앱은 모든 연령의 사용자가 사용할 수 있습니다. 아동의 개인정보를 수집하지 않습니다.</p>
-
-        <h2>8. 개인정보 처리방침 변경</h2>
-        <p>본 처리방침이 변경될 경우:</p>
+        <h2>7. 데이터 보안</h2>
         <ul>
-            <li>변경 사항은 이 페이지에 게시됩니다</li>
-            <li>중요한 변경사항이 있을 경우 앱 업데이트를 통해 알려드립니다</li>
-            <li>변경된 처리방침은 게시일로부터 효력이 발생합니다</li>
+            <li>Google과의 통신은 HTTPS로 암호화됩니다.</li>
+            <li>기기의 데이터는 Android 앱 전용 저장소에 있어 다른 앱이 읽을 수 없습니다.</li>
         </ul>
 
-        <h2>9. 사용자 권리</h2>
-        <p>사용자는 다음 권리를 가집니다:</p>
-        <ul>
-            <li>언제든지 앱을 삭제하여 모든 데이터를 제거할 수 있습니다</li>
-            <li>개인정보 처리에 대한 문의를 할 수 있습니다</li>
-            <li>본 처리방침에 동의하지 않을 경우 앱 사용을 중단할 수 있습니다</li>
-        </ul>
+        <h2>8. 아동</h2>
+        <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+        <h2>9. 처리방침 변경</h2>
+        <p>변경 사항은 이 페이지에 게시하며, 중요한 변경은 앱 업데이트 안내로 알려 드립니다.</p>
 
         <div class="contact-info">
             <h2>10. 연락처</h2>
-            <p>개인정보 처리방침에 대한 문의사항이 있으시면 아래로 연락해 주세요:</p>
             <ul>
                 <li><strong>개발자:</strong> 김명인</li>
                 <li><strong>이메일:</strong> jeomcoder@outlook.com</li>
-                <li><strong>앱명:</strong> 디데이</li>
+                <li><strong>앱명:</strong> Days - 디데이 위젯</li>
             </ul>
         </div>
 
         <p style="margin-top: 40px; text-align: center; color: #7f8c8d; font-size: 14px;">
-            본 개인정보 처리방침은 2025년 7월 21일부터 시행됩니다.
+            본 개인정보 처리방침은 2026년 12월 7일부터 시행됩니다.
+        </p>
+
+        <hr id="en">
+
+        <h1>Days - D-day Widget Privacy Policy</h1>
+        <div class="date">Last updated: December 7, 2026</div>
+
+        <div class="highlight">
+            <strong>Summary:</strong> Days (package com.MyDays.lifelog) has no sign-up and no developer server. Your D-days, diary and photos are stored <strong>only on your device</strong>. Only if you turn on Google Drive backup is a backup file saved to <strong>a hidden app-only folder in your own Google Drive</strong>, which nobody else, including the developer, can see. The app uses Google AdMob ads and Firebase usage statistics and crash reporting.
+        </div>
+
+        <h2>1. Information we handle</h2>
+        <h3>1.1 What you enter (stored on device)</h3>
+        <ul>
+            <li>D-days: title, date (solar or lunar), counting method, memo, category, decoration (colors, themes, stickers, fonts), reminder settings, background photo</li>
+            <li>Diary entries and photos, to-dos, letters to the future</li>
+            <li>App settings (language, display mode, reminder time, widget and status bar settings)</li>
+        </ul>
+        <p>This data stays in the app's private storage and is never sent to the developer. Only photos you pick are copied into app storage.</p>
+
+        <h3>1.2 Google account (only when Drive backup is on)</h3>
+        <ul>
+            <li>When you turn on Google Drive auto backup in Settings, Google Sign-In gives the app your <strong>account email address</strong>, used only on the device to show which account is connected.</li>
+            <li>The only Drive permission requested is <code>drive.appdata</code>, which gives access solely to a <strong>hidden folder created for Days</strong>. The app cannot see or read any of your other Drive files.</li>
+            <li>The app uploads, lists, downloads and deletes backup files (the data in 1.1, including photos) in that folder, keeping the 2 most recent.</li>
+        </ul>
+
+        <h3>1.3 Collected automatically</h3>
+        <ul>
+            <li><strong>Usage statistics (Firebase Analytics)</strong>: screens viewed, features used (e.g. adding a widget, creating a D-day), app version, device model, approximate region (country/city level) and app instance ID. Used only to improve the app; <strong>D-day titles, diary text and photos are never sent.</strong></li>
+            <li><strong>Crash reports (Firebase Crashlytics)</strong>: error logs when the app crashes, device model and OS version.</li>
+            <li><strong>Ads (Google AdMob)</strong>: may collect the advertising ID, device information and IP address to serve and measure ads. Rewarded ads play only when you tap them. Ads are not shown after purchasing Lifetime Premium.</li>
+        </ul>
+
+        <h3>1.4 In-app purchase</h3>
+        <p>Lifetime Premium is processed by Google Play Billing. The app receives only the purchase status and its verification data, never card numbers or other payment details.</p>
+
+        <h2>2. Use of Google user data</h2>
+        <p>Days' use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+        <ul>
+            <li>Google Drive and Google account data are used only to provide the backup and restore features you request.</li>
+            <li>They are not sent to any developer server, not sold or shared with third parties, and not used for advertising or analytics.</li>
+            <li>No human reads this data.</li>
+        </ul>
+
+        <h2>3. Network connections</h2>
+        <ul>
+            <li><strong>Google Sign-In and Google Drive</strong>: only when Drive backup is on. Automatic backups run only on Wi-Fi; "Back up now" runs when you tap it.</li>
+            <li><strong>Google AdMob and Firebase</strong>: for the purposes in 1.3.</li>
+            <li><strong>Google Play</strong>: in-app purchase, app rating and update checks.</li>
+            <li>No other servers are contacted.</li>
+        </ul>
+
+        <h2>4. Retention and deletion</h2>
+        <ul>
+            <li>On-device data is kept until you delete it or uninstall the app, which removes it.</li>
+            <li>Drive keeps only the 2 most recent backups; older ones are deleted automatically.</li>
+            <li>Turning off auto backup in Settings revokes the app's Drive access; choose "Delete and turn off" to remove the Drive backups too. Backups you kept can be removed in Google Drive on the web → Settings → Manage apps → Days → "Delete hidden app data".</li>
+            <li>You can also revoke Days' access at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+            <li>Usage statistics and crash reports are kept under Google's retention policies. The advertising ID can be reset or deleted in your device settings.</li>
+            <li>The developer never receives your D-days, diary or photos, so there is nothing for us to delete on your behalf.</li>
+        </ul>
+
+        <h2>5. Sharing</h2>
+        <p>We do not sell personal data. Apart from the Google services in 1.3 (AdMob, Firebase), nothing is shared; images or text are passed to another app only when you tap "Share" and choose that app.</p>
+
+        <h2>6. Permissions</h2>
+        <ul>
+            <li><strong>Internet</strong>: Google Drive backup, ads, usage statistics and crash reports, in-app purchase</li>
+            <li><strong>Notifications, exact alarms, run at startup</strong>: D-day reminders, letter delivery, status bar pin, midnight widget refresh</li>
+            <li><strong>Photo picker</strong>: reads only the photos you choose for backgrounds or diary entries (Android photo picker; no full photo library access)</li>
+            <li><strong>File picker</strong>: reads only the backup file you choose to import</li>
+        </ul>
+
+        <h2>7. Security</h2>
+        <ul>
+            <li>Communication with Google uses HTTPS.</li>
+            <li>On-device data lives in Android's app-private storage, which other apps cannot read.</li>
+        </ul>
+
+        <h2>8. Children</h2>
+        <p>Days is not directed at children under 13 and does not knowingly collect their personal data.</p>
+
+        <h2>9. Changes</h2>
+        <p>Changes will be posted on this page, and significant changes will be announced in an app update.</p>
+
+        <div class="contact-info">
+            <h2>10. Contact</h2>
+            <ul>
+                <li><strong>Developer:</strong> Myungin Kim</li>
+                <li><strong>Email:</strong> jeomcoder@outlook.com</li>
+                <li><strong>App:</strong> Days - D-day Widget</li>
+            </ul>
+        </div>
+
+        <p style="margin-top: 40px; text-align: center; color: #7f8c8d; font-size: 14px;">
+            This policy is effective as of December 7, 2026.
         </p>
     </div>
 </body>
-</html> 
+</html>
